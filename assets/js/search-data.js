@@ -97,6 +97,13 @@ ninja.data = [{
           window.open("mailto:%70%68%64%32%32%30%31%31%32%31%30%30%34@%69%69%74%69.%61%63.%69%6E", "_blank");
         },
       },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/leonnoble", "_blank");
+        },
+      },{
         id: 'social-inspire',
         title: 'Inspire HEP',
         section: 'Socials',
@@ -104,11 +111,18 @@ ninja.data = [{
           window.open("https://inspirehep.net/authors/2967305", "_blank");
         },
       },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0009-0004-3138-1130", "_blank");
+        },
+      },{
         id: 'social-scholar',
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=LSritLYAAAAJ&hl", "_blank");
+          window.open("https://scholar.google.com/citations?user=LSritLYAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
