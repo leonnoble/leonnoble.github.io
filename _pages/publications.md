@@ -23,7 +23,7 @@ nav_order: 2
         <div class="text-muted">Second-author publications</div>
       </div>
       <div class="col-6 col-md-3">
-        <h2 class="mb-0">5</h2>
+        <h2 class="mb-0">7</h2>
         <div class="text-muted">Significant contribution</div>
       </div>
       <div class="col-6 col-md-3">
